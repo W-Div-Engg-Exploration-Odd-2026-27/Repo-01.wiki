@@ -35,3 +35,4 @@
 | 8 | Assisting with voice for reminders | speaker | 8 ohm 0.25w speaker | 8 ohm 10w | buzzer | 4 Ohm 3W Speaker |
 
 ## 5.Sketch of generated concepts 
+<img width="1200" height="1600" alt="WhatsApp Image 2026-10-07 at 6 31 28 PM" src="https://github.com/user-attachments/assets/a81e95f5-4a71-4f5b-9f8a-93965c9e8cf0" />
