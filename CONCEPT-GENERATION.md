@@ -33,3 +33,5 @@
 | 6 | Powering the robot | Li-Ion Cell | NiMH cells | lipo3,7 | power through laptop | power through laptop |
 | 7 | Identifying objects | ov2640 | ov3640 | ov5640 | ov7670 | ov7725 |
 | 8 | Assisting with voice for reminders | speaker | 8 ohm 0.25w speaker | 8 ohm 10w | buzzer | 4 Ohm 3W Speaker |
+
+## 5.Sketch of generated concepts 
